@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Realize Image"
+  short_description: "先确认机位、画风和画质，再用 Blender 构图和 Image 2.6 生图"
+  default_prompt: "用 $visual-realize-image 把我的剧情做成一张第一人称实景风格图片，先确认需求。"

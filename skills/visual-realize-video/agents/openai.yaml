@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Realize Video"
+  short_description: "先确认镜头、画风和画质，再用 Blender 预演和 MiniMax H3 生成"
+  default_prompt: "用 $visual-realize-video 把我的剧情做成第一人称视频，先给镜头建议并确认需求。"
